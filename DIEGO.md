@@ -1,1 +1,2 @@
-<img width="474" height="266" alt="image" src="https://github.com/user-attachments/assets/9a983d7f-f3ee-48b5-858c-eb9543966e2b" />
+#i learned that am sigma boy
+<img width="474" height="266" alt="image" src="https://github.com/user-attachments/assets/5636755e-9d8d-4ffa-9c9c-2c64e7fe362d" />
