@@ -1,4 +1,6 @@
 i learned that am sigma boy
+https://i.ytimg.com/vi/AK2WL7DLdbo/maxresdefault.jpg
+
 
                                 
 
