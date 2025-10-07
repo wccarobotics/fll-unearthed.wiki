@@ -1,5 +1,6 @@
 joseph
-<img width="43" height="24" alt="image" src="https://github.com/user-attachments/assets/b205ec13-3da5-4656-bd5a-1b294e077136" />
+<img width="190" height="170" alt="image" src="https://github.com/user-attachments/assets/c20f4f59-3b7c-4e76-a49e-132b42ccdc27" />
+is this were you play joseph?
 
 
 
