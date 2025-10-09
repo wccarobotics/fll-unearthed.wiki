@@ -15,4 +15,24 @@
 # Innovation project
 - Be happy!
 - Research
+  - Find sources with information about archaeology
+    - Reputable sources
+      - .org, .gov, .edu
+      - Organizations
+      - Professionals / experts
+      - Newspapers
+    - Not reputable sources (still useful for learning)
+      - Wikipedia (#1 not to use)
+      - Artificial intelligence
+  - Learn about archaeology
+  - Learn about problems archaeologists face
+  - Take notes about what we learn and from where!
 - Find a problem we want to solve
+  - Brainstorm problems and possible solutions
+  - Choose which one to focus on as a team (discussion, voting, ???)
+- Model / prototype
+- Meet with experts
+  - Get feedback on solution
+- Improve proposal
+
+
