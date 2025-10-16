@@ -30,4 +30,5 @@ To log into GitHub from home, try following these instructions: [[Github login]]
 Archaeology Day at the Indiana State Museum 2025](https://www.youtube.com/watch?v=G8DGblAjqF8) - Weston and Diego, Phanaleah and Jehu
 - [
 Ask an Archaeologist: Tech Edition](https://www.youtube.com/watch?v=z2EOYJo5Rgo) - Joseph and Alex
-- [Exploring Archaeological Challenges](https://www.youtube.com/watch?v=VJICzYB8rqk) - Society for American Archaeology - Caleb
+- [Exploring Archaeological Challenges](https://www.youtube.com/watch?v=VJICzYB8rqk) - Society for American Archaeology - Phanaleah and Jehu
+- [Junior Archaeologist Activity Book](https://www.nps.gov/subjects/archeology/upload/JrArch-ParentGuide_2025_english_508.pdf) - This is an archeologist activity book from the National Park Service.  You don't need to complete the activities but if you read through all of them you will learn a lot about archeology. - Caleb
