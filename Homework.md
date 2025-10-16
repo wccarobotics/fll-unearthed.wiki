@@ -27,7 +27,7 @@ To log into GitHub from home, try following these instructions: [[Github login]]
 
 - [Ask an Archaeologist: Unearthing Challenges in Archaeology](https://www.youtube.com/watch?v=A10Vsbmn-q4) - This is a video which is a discussion with some archeologists and was made for this season of First Lego League.  The video is about an hour long. - Payton and Hely
 - [
-Archaeology Day at the Indiana State Museum 2025](https://www.youtube.com/watch?v=G8DGblAjqF8) - Weston and Diego, Phanaleah and Jehu
+Archaeology Day at the Indiana State Museum 2025](https://www.youtube.com/watch?v=G8DGblAjqF8) - Weston and Diego
 - [
 Ask an Archaeologist: Tech Edition](https://www.youtube.com/watch?v=z2EOYJo5Rgo) - Joseph and Alex
 - [Exploring Archaeological Challenges](https://www.youtube.com/watch?v=VJICzYB8rqk) - Society for American Archaeology - Phanaleah and Jehu
