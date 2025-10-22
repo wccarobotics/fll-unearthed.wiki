@@ -4,7 +4,9 @@ i learned that am sigma boy
 brainrot                                 
 
 
-<img width="474" height="474" alt="image" src="https://github.com/user-attachments/assets/0c64fcb0-4b18-461e-9969-76b3d8d5bc92" />
+<
+<img width="474" height="474" alt="image" src="https://github.com/user-attachments/assets/541b4071-9e9c-4426-995e-4761771b241e" />
+
 
 
 
