@@ -26,9 +26,22 @@ To log into GitHub from home, try following these instructions: [[Github login]]
 # Assignments
 
 - [Ask an Archaeologist: Unearthing Challenges in Archaeology](https://www.youtube.com/watch?v=A10Vsbmn-q4) - This is a video which is a discussion with some archeologists and was made for this season of First Lego League.  The video is about an hour long. - Payton and Hely
+  - Archaeologists use different tools the deeper they dig down into the ground
+  - As they get closer to the level where there are likely to be artifacts, they use tools that will avoid breaking the artifacts such as toothbrushes.
 - [
 Archaeology Day at the Indiana State Museum 2025](https://www.youtube.com/watch?v=G8DGblAjqF8) - Weston and Diego
+  - There are multiple types of archaeologist.  Some do underwater archaeology, cultural resource management, studying human remains.
 - [
 Ask an Archaeologist: Tech Edition](https://www.youtube.com/watch?v=z2EOYJo5Rgo) - Joseph and Alex
+  - Archaeologist try to put a lot of information so that other archaeologist can learn also
+  - they make models of artifacts (on computers) so that other people can see what they look like
+  - They will try to take the most fragile artifacts last (?)
+  - technology help the archeologist a lot for discovering things
+    - Satellite images
+    - Ways to see through ground (radar?)
 - [Exploring Archaeological Challenges](https://www.youtube.com/watch?v=VJICzYB8rqk) - Society for American Archaeology - Phanaleah and Jehu
+  - Were using drones to scout areas but trees could get in the way
 - [Junior Archaeologist Activity Book](https://www.nps.gov/subjects/archeology/upload/JrArch-ParentGuide_2025_english_508.pdf) - This is an archeologist activity book from the National Park Service.  You don't need to complete the activities but if you read through all of them you will learn a lot about archeology. - Caleb
+  - Archaeology is the study of past people through the things they left behind
+  - Archaeology is different than paleontology, biology.  But it uses some of the same tools
+  - Time capsules - people make these so people in the future can see what life was like
