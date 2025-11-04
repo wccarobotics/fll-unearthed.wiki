@@ -16,4 +16,4 @@
  - The color can also show on the button.
  - She can now stop at a color because she can see it. 
  - She drove to fast and her wheel fell of.
- - Today was great (*v*)
+ - Today was great (^v^)
