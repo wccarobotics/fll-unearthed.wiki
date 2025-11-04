@@ -8,3 +8,12 @@
 - Shelly finished an Obstacle Course
 - I fixed the angles so it would be accurately turning
 - We don't judge body size (T~T)
+
+# 11/4/25 (#v#)
+ - Today Shelly got a color sensor put in.
+ - She had to remove some of her bling tho (sadly).
+ - I was able to code the color sensor to show the color on the computer.
+ - The color can also show on the button.
+ - She can now stop at a color because she can see it. 
+ - She drove to fast and her wheel fell of.
+ - Today was great (*v*)
