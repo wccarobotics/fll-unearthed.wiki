@@ -15,5 +15,9 @@
  - I was able to code the color sensor to show the color on the computer.
  - The color can also show on the button.
  - She can now stop at a color because she can see it. 
- - She drove to fast and her wheel fell of.
+ - She drove to fast and her wheel fell off.
  - Today was great (^v^)
+
+
+
+<img width="460" height="569" alt="Christmas" src="https://github.com/user-attachments/assets/5a4feb7a-fd2e-43e6-9495-d1ba595c9ba2" />
