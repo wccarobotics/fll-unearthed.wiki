@@ -9,7 +9,7 @@
 - I fixed the angles so it would be accurately turning
 - We don't judge body size (T~T)
 
-# 11/4/25 (#v#)
+# 11/4/25 (-v-)
  - Today Shelly got a color sensor put in.
  - She had to remove some of her bling tho (sadly).
  - I was able to code the color sensor to show the color on the computer.
