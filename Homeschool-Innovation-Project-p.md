@@ -1,0 +1,45 @@
+- Clear definition of problem
+  - Show pictures and explain problem clearly
+  - Good research on problem
+  - Talk to archeologists to verify problem
+- Clear, detailed research from a variety of sources
+  - List archaeologists that we talked
+  - Do research using a variety of sources (videos, articles, archaeologists)
+  - Keep track of what we learned and from where
+  - Include that in Innovation project presentation
+- Clear evidence of effective project plan
+  - Show this plan
+- Clear evidence that development process involved all team members
+  - Have each team member present a part of the innovation project presentation
+  - Show everybody's ideas
+  - Whole team should be involved in choosing innovation project (via discussion, voting, etc).  Tell judges how you chose and how you included everyone
+  - Continue to have participation from all team members throughout development process and document that
+- Detailed explanation of innovation in solution
+  - Research existing solutions and explain how proposal is different and improved
+  - Ask an archaeologist whether such a solution already exists
+- Detailed model or drawing that represents the solution
+  - Make a prototype of solution if possible
+  - Prototyping ideas - 3D printing, cardboard, household materials, wood, Legos, plastic, clay
+  - Have chart or diagram showing how different parts of solution work
+  - Poster board, draw diagram
+  - Use AI to help create diagrams
+- Solution shared with multiple people groups
+  - Try to talk to 5 - 10 different archaeologists to share solution
+  - Get feedback on idea / prototype
+    - Is this useful?  Does the solution already exist?  Suggestions for improvements?
+  - Share who you talked to and what you learned
+- Evidence of improvements based on feedback
+  - Explain how solution was improved based on feedback
+  - Explain process of improving solution
+  - Show different versions of prototypes or models
+- Clear explanation of solution and impact on others
+  - Prepare presentation ahead of time and practice it a lot!
+  - If an archaeologist could actually use the solution that would help to show a big impact!
+  - Make sure presentation covers how solution would improve things for archaeologists
+- Presentation clearly shows pride and enthusiasm for work
+  - Put a billion smiley faces
+  - Be confident
+  - Say that you're the best team!
+  - Have team members fill out rating for how "cool" solution is?
+  - Have each team member talk about what their favorite part is
+
