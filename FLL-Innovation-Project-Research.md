@@ -11,8 +11,13 @@ Gold is almost nearly immune to the effects of corrosion.
 Zinc is highly resistant to the affects of corrosion compared to gold. But, it is not on the level of gold in those terms.
 
 Most artifacts are mad of bones Ceramics and shells. Such things like pots and bowls and cups were made of Clay and things like shells.
+
+                                                  physical force
+so a artifacts can get damaged by physical force
+                                                  theft and vandalism
+so another way that artifacts can be damaged is by theft and vandislm  
+
  
------------------------------------------------------------------------------------------------------------------------------------------------------------
 
  # Phanaelah (@`~'@)
  # 1/13/25 
