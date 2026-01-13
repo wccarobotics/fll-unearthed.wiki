@@ -15,4 +15,15 @@ Most artifacts are mad of bones Ceramics and shells. Such things like pots and b
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
  # Anael
+# 1/13/25 (@~@)
+ - Radon (Rn) is the most dense gas
+ - Sulfur Hexafluoride (SF6) is the second most dense gas
+ - Radon is radioactive
+ - Mixixng Rn and SF6 would (Or as a result of a spill) would cause heat, fire, explosion, or toxic gases
+ - Clay does not damage artifacts (Apperently)
+ - Distilled water does not damage artifacts
+ - Distilled water avoids harsh chemicals that could damage the relic
+ - Keep the water at 18-22 C (64.4 - 71.6 F)
+ - For storage, keep humidity at 45-55% (@v@)
+
  
