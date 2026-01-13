@@ -1,7 +1,7 @@
  # 9/30/25 (^.^)
 - I made Shelly do a TikTok dance lol
 - We figured out how to make her go faster
-- If the robot isn't level, it is gonna turn a bunch (@~@)
+- If the robot isn't level, it is gonna turn a bunch (^-^)
 
 
  # 9/30/25 (ToT)
@@ -18,6 +18,13 @@
  - She drove to fast and her wheel fell off.
  - Today was great (^v^)
 
-
-
-<img width="460" height="569" alt="Christmas" src="https://github.com/user-attachments/assets/5a4feb7a-fd2e-43e6-9495-d1ba595c9ba2" />
+# 1/13/25 (@~@)
+ - Radon (Rn) is the most dense gas
+ - Sulfur Hexafluoride (SF6) is the second most dense gas
+ - Radon is radioactive
+ - Mixixng Rn and SF6 would (Or as a result of a spill) would cause heat, fire, explosion, or toxic gases
+ - Clay does not damage artifacts (Apperently)
+ - Distilled water does not damage artifacts
+ - Distilled water avoids harsh chemicals that could damage the relic
+ - Keep the water at 18-22 C (64.4 - 71.6 F)
+ - For storage, keep humidity at 45-55% (@v@)
