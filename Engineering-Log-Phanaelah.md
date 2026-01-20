@@ -30,6 +30,6 @@
  - For storage, keep humidity at 45-55% (@v@)
 
 # 1/20/26 (|_|)
- -Polyethylene Glycol is known to be able to preserve artifact (Mostly wooden ones)
+ -Polyethylene Glycol is known to be able to preserve artifacts (Mostly wooden ones)
    
 
