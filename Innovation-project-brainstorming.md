@@ -1,4 +1,4 @@
-# Ideas for archaeology problems and solutions
+# Ideas for archaeology problems and solutions - 11/13/2025
 
 - Really big brush to help excavate more quickly
 - Turn air into water for hydration
@@ -14,3 +14,105 @@
 - Tent with air conditioning. Based on idea that costumes (for example for mascots) will have a small battery powered cooler
 - Website where you can donate
 - Detailed way to look underground
+
+# 1/29/2026 - Innovation project brainstorming
+
+(See also picture of whiteboard brainstorm)
+
+## What do archaeologists do?
+
+- Find artifacts
+- Understand past
+- Dig
+- Stand in sun
+  - Dig sites -> desert
+    - Sands dry artifacts
+    - Water deteriorates artifacts
+    - No people, remote
+    - Dangerous animals
+- Excavation takes time
+  - Need to be careful, don't break artifacts
+    - Dig slowly
+  - Square grid - record where artifacts were found
+- Dig something up -> Study it -> Send to lab
+- Before dig
+  - Planning / research
+  - Drones
+  - Supplies
+    - Water, boots, food
+    - Magnifying glass
+  - Permission
+  - Pray
+  - Money
+  - Proposal
+- After dig
+  - Thank God
+  - Study
+  - Share learnings
+    - YouTube
+    - Papers in magazines/journals - to share with other archaeologists
+    - News
+    - Museums - non-archaeologists
+
+## Problems archaeologists have
+
+- Heat
+- Dehydration
+- Dangerous animals
+- Remote sites
+  - Hard to get supplies
+  - No wifi
+  - Help not available
+  - Hard to get there
+  - Not comfortable
+- Breaking artifacts
+- Need correct tools
+- Tools could break
+- Ground might be very hard
+- Might not find anything
+- Excavation is slow
+- Hard to keep track of information about artifacts
+- Computer viruses
+- Studying and Lab
+  - Lost artifacts
+  - Damage during transport
+  - Lab might break it - clumsy lab workers
+  - Preservation
+  - Can't discover anything from an artifact
+- Might not get permission
+- Hard to budget accurately
+- Not enough money
+- People don't care about archaeology
+
+## Solutions to problems - 2/2/2026
+
+- People don't care
+  - Show something interesting
+  - Team talks to people about archaeology
+  - Bribe with food, hand out flyers/newspapers
+- Slow excavation
+  - Drill with x-ray vision, automatic shovel, robot x-ray dogs to dig
+  - More people
+  - AI bots that work 24/7
+- People get tired outside
+  - Shifts
+  - Hat with water tube to drink
+  - Energy drinks
+- Not enough money
+  - Sell artifacts
+  - Second job
+  - Use cheaper equipment or drinks
+  - Make a Mr. Beast video to raise money
+  - Loans
+  - Buy or make bitcoin
+  - Archaeologist crypto currency -> Make it look cool
+  - Donate, GoFundMy
+- Keeping track of data
+  - Data chart
+  - Universal online system
+- Need big discoveries
+  - Going from place to place
+- Dangerous animals
+  - RPG (rocket propelled grenade)
+  - Tranquilizer darts
+  - Pest control
