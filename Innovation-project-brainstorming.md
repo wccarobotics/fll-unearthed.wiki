@@ -1,3 +1,6 @@
+- [Judging Rubrics](https://firstinspires.blob.core.windows.net/fll/challenge/2025-26/fll-challenge-unearthed-rubrics-color.pdf)
+- [[FLL-Innovation-Project-Research]]
+
 # Ideas for archaeology problems and solutions - 11/13/2025
 
 - Really big brush to help excavate more quickly
@@ -56,8 +59,6 @@
 
 ## Problems archaeologists have
 
-![20260203 Innovation Project Solution Brainstorming](https://github.com/user-attachments/assets/b57bb699-bbd3-4353-b421-0f15aa4b863d)
-
 - Heat
 - Dehydration
 - Dangerous animals
@@ -87,6 +88,8 @@
 - People don't care about archaeology
 
 ## Solutions to problems - 2/2/2026
+
+![20260203 Innovation Project Solution Brainstorming](https://github.com/user-attachments/assets/b57bb699-bbd3-4353-b421-0f15aa4b863d)
 
 - People don't care
   - Show something interesting
