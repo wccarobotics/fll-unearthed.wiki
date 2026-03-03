@@ -17,7 +17,7 @@
 
 # 1/29/2026 - Innovation project brainstorming
 
-(See also picture of whiteboard brainstorm)
+![20260129 Innovation Project Brainstorming](https://github.com/user-attachments/assets/6389ec40-574d-43f6-b5fd-ea2e898ad568)
 
 ## What do archaeologists do?
 
@@ -55,6 +55,8 @@
     - Museums - non-archaeologists
 
 ## Problems archaeologists have
+
+![20260203 Innovation Project Solution Brainstorming](https://github.com/user-attachments/assets/b57bb699-bbd3-4353-b421-0f15aa4b863d)
 
 - Heat
 - Dehydration
