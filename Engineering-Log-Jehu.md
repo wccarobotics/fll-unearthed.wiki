@@ -1,1 +1,1 @@
-Myow
+Dr.imperio was our teacher for robotics cause were doing something with hydration and were a water powder pack and it will make you more hydride and the powder will make you more hydrated. So, the doctor said that this idea was really good, and he said that we should do it for robotics. And not only water is the best thing to be hydrated. So, the test is going to do /skin test/urine test/ mouth, dryness/ heartrate and other things 
