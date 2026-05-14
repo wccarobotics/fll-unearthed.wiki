@@ -18,4 +18,10 @@
 
 ## Run 3 - Silo
 
-- 
+1 technician
+
+- 12.9 seconds, 20 points
+- 19.1 seconds, 30 points
+- 13.7 seconds, 30 points
+- 13.8 seconds, 30 points
+- 13.5 seconds, 30 points
