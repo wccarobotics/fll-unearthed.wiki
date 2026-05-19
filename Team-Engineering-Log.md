@@ -25,3 +25,12 @@
 - 13.7 seconds, 30 points
 - 13.8 seconds, 30 points
 - 13.5 seconds, 30 points
+
+## Run 4 - what's on sale / tip the scales
+
+- 24 seconds, 50 points
+- 21.3 seconds, 50 points
+- 21.6 seconds, 50 points
+- Hit boat, 50 points
+- 22.2 seconds, 50 points
+- 20.9 seconds, 50 points
