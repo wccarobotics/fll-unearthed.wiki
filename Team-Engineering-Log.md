@@ -37,5 +37,17 @@
 - 22.2 seconds, 50 points
 - 20.9 seconds, 50 points
 
+# 5/21/2026
+
 ## Run 4 - Salvage Operation
 
+- 14.9 seconds, 30 points 
+- 13.8 seconds, 30 points 
+- 12.7 seconds, 30 points 
+- 17.8 seconds, 30 points
+- 12.0 seconds, 30 points 
+
+
+## Run 5 - minecart, map ravel  , brushing
+
+- 
