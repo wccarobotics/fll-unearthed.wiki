@@ -48,6 +48,10 @@
 - 12.0 seconds, 30 points 
 
 
-## Run 5 - minecart, map ravel  , brushing
+## Run 5 - minecart, map ravel, brushing
 
-- 
+- 22.2 seconds 80 points full points 
+- 22.6 seconds 70 points
+- 21.9 seconds 80 points full points
+- 20.0 seconds 70 points
+- 18.0 seconds 70 points
