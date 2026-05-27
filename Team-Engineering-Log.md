@@ -55,3 +55,11 @@
 - 21.9 seconds 80 points full points
 - 20.0 seconds 70 points
 - 18.0 seconds 70 points
+
+## Run 6 - statue and angler artifacts
+- 34.4 seconds 60 points full points
+- 30.7 seconds 30 point
+- 31 seconds 60 points full points.
+- 38.8 second 60 point full point. 
+- 28.9 seconds 60 point full point 
+
