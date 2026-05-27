@@ -63,3 +63,10 @@
 - 38.8 second 60 point full point. 
 - 28.9 seconds 60 point full point 
 
+## run 7 site marking 
+
+- 4 second 0 point 
+- 3.3 second 0 point 
+- 3.6 second 0 point 
+- 3.5 second 10 point 
+- 3.5 second 10 point 
